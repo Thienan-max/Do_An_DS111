@@ -14,8 +14,8 @@ Phân tích dữ liệu và dự đoán giá bán **máy lạnh treo tường** 
 │       ├── D1_R1_M1.csv ... D4_R2_M2.csv  # 4 pipeline dữ liệu (R1/R2 × M1/M2)
 │       ├── ket_qua_kich_ban.csv        # Bảng kết quả 12 kịch bản + 3 baseline (RepeatedKFold 5×5)
 │       ├── ket_qua_theo_fold.csv       # Chi tiết từng fold
-│       ├── so_sanh_kich_ban.csv        # Chênh RMSE so với kịch bản tốt nhất (SE hiệu chỉnh Nadeau–Bengio), dùng để chọn mô hình
-│       ├── he_so_mo_hinh.csv           # Bảng hệ số mô hình được chọn (D1 · LR) kèm 95% CI & p-value
+│       ├── so_sanh_kich_ban.csv        # Chênh RMSE so với kịch bản tốt nhất (% và số lần chia kém hơn), dùng để chọn mô hình
+│       ├── he_so_mo_hinh.csv           # Bảng hệ số mô hình được chọn (D1 · LR) kèm dải qua 25 lần huấn luyện lại
 │       ├── duong_gia_theo_hp.csv       # Đường giá dự đoán theo HP (Linear vs Polynomial)
 │       └── du_doan_ngoai_mau.csv       # Giá dự đoán ngoài mẫu 5-fold CV cho 210 sản phẩm
 ├── figures/                            # 9 biểu đồ báo cáo đồng bộ style (PNG 300 DPI & PDF)
